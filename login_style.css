@@ -1,0 +1,206 @@
+/* ---------- 1. General Setup & Variables ---------- */
+:root {
+    --primary-color: #ff6b6b; /* Accent color (example, change as needed) */
+    --secondary-color: #4ECDC4; /* Accent color 2 (example) */
+    --dark-text: #2c3e50;      /* Dark text for headings */
+    --light-text: #7f8c8d;     /* Lighter text for paragraphs */
+    --background-color: #fdfaf6; /* Off-white background */
+    --nav-text: #34495e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--dark-text);
+    overflow-x: hidden; /* Prevents horizontal scroll */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* ---------- 2. Navigation Bar ---------- */
+.navbar {
+    padding: 30px 0;
+}
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--dark-text);
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: var(--nav-text);
+    font-weight: 600;
+    font-size: 16px;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+.navbar nav a:hover {
+    color: var(--primary-color);
+}
+
+.navbar nav a.active {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+/* ---------- 3. Social Media Links (Fixed) ---------- */
+.social-links {
+    position: fixed;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.social-links a {
+    color: var(--light-text);
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+
+/* ---------- 4. Hero Section ---------- */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1; /* Takes up 50% of the space */
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.hero-text h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    margin: 10px 0 20px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: var(--light-text);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.cta-button i {
+    margin-left: 8px;
+}
+
+.cta-button:hover {
+    background-color: #ff4757; /* Darker shade of primary */
+    transform: translateY(-3px);
+}
+
+/* ---------- 5. Hero Image (Placeholder) ---------- */
+.hero-image {
+    flex: 1; /* Takes up 50% of the space */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* THIS IS THE PLACEHOLDER - REPLACE IT */
+.image-placeholder {
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    animation: blob-animate 8s ease-in-out infinite;
+}
+
+/* Fun animation for the placeholder */
+@keyframes blob-animate {
+    0% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+    50% { border-radius: 60% 40% 30% 70% / 60% 70% 30% 40%; }
+    100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+}
+
+/* ---------- 6. Responsive (for small screens) ---------- */
+@media (max-width: 992px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+   .hero-text {
+        order: 2; /* Text comes after image on mobile */
+        max-width: 100%;
+    }
+    
+    .hero-image {
+        order: 1; /* Image comes first on mobile */
+        margin-bottom: 40px;
+    }
+    
+    .image-placeholder {
+        width: 300px;
+        height: 300px;
+    }
+
+    .social-links {
+        display: none; /* Hide social links on small screens */
+    }
+
+    .navbar .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

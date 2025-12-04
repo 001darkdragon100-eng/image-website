@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meet Our Artists</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .team-section {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .team-section h1 {
+      font-size: 3rem;
+      color: #fff;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+      animation: fadeInDown 1.2s ease-in-out;
+    }
+
+    .team-section p {
+      color: #ccc;
+      margin-bottom: 60px;
+      font-size: 1.1rem;
+      animation: fadeInUp 1.5s ease-in-out;
+    }
+
+    .team-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      justify-items: center;
+      padding: 0 40px;
+    }
+
+    .member {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 30px;
+      width: 100%;
+      max-width: 300px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      opacity: 0;
+    }
+
+    .member:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.15);
+    }
+
+    .member h2 {
+      color: #00ffff;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .member h4 {
+      color: #ffcc00;
+      margin-bottom: 15px;
+      font-size: 1rem;
+    }
+
+    .member p {
+      color: #ddd;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .member span {
+      display: block;
+      margin-top: 15px;
+      color: #aaa;
+      font-size: 0.85rem;
+    }
+
+    /* Animations */
+    @keyframes fadeInLeft {
+      from {opacity: 0; transform: translateX(-50px);}
+      to {opacity: 1; transform: translateX(0);}
+    }
+    @keyframes fadeInRight {
+      from {opacity: 0; transform: translateX(50px);}
+      to {opacity: 1; transform: translateX(0);}
+    }
+    @keyframes zoomIn {
+      from {opacity: 0; transform: scale(0.8);}
+      to {opacity: 1; transform: scale(1);}
+    }
+    @keyframes flipIn {
+      from {opacity: 0; transform: rotateY(90deg);}
+      to {opacity: 1; transform: rotateY(0);}
+    }
+
+    /* Member-specific animations */
+    .member:nth-child(1) {animation: fadeInLeft 1.2s ease forwards;}
+    .member:nth-child(2) {animation: fadeInRight 1.2s ease forwards 0.3s;}
+    .member:nth-child(3) {animation: zoomIn 1.2s ease forwards 0.6s;}
+    .member:nth-child(4) {animation: flipIn 1.2s ease forwards 0.9s;}
+
+  </style>
+</head>
+<body>
+
+  <section class="team-section">
+    <h1>Meet Our Artists</h1>
+    <p>Creative minds behind our beautiful website — each bringing unique skills to make ideas come alive.</p>
+
+    <div class="team-container">
+      <div class="member">
+        <h2>Utkarsh Kumar</h2>
+        <h4>CSS Styling</h4>
+        <p>Creating stylesheets (<b>style.css</b>), designing fonts, spacing, hover effects, and animations.  
+           Ensures pages are responsive and look stunning across all devices.</p>
+        <span>Email: utkarshkumar3@shooliniuniversity.com</span>
+        <span>Reg No: GF202566925</span>
+      </div>
+
+      <div class="member">
+        <h2>Kaushal Kumar</h2>
+        <h4>HTML Structure</h4>
+        <p>Designs navigation bars, footers, and page layouts using semantic tags like  
+           <b>&lt;section&gt;</b> and <b>&lt;article&gt;</b>. Builds the solid foundation of our website.</p>
+        <span>Email: kaushalkumar@shooliniuniversity.com</span>
+        <span>Reg No: GF202571453</span>
+      </div>
+
+      <div class="member">
+        <h2>Rahul Kumar Mandal</h2>
+        <h4>Content Creator / Writer</h4>
+        <p>Writes engaging content for “About Us”, “Team”, and “Services” pages.  
+           Crafts catchy headings and creative captions to give life to the project.</p>
+        <span>Email: rahulmandal@shooliniuniversity.com</span>
+        <span>Reg No: INGF202514606</span>
+      </div>
+
+      <div class="member">
+        <h2>Chahat</h2>
+        <h4>Project Manager / Tester</h4>
+        <p>Tests navigation, links, and forms for smooth performance.  
+           Ensures files are well-organized and prepares the final report and presentation.</p>
+        <span>Email: chahatkumar@shooliniuniversity.com</span>
+        <span>Reg No: GF202570872</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
